@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dv0w8wyfkeu82"]
+
+[ext_resource type="Script" uid="uid://b0l23hruy3wth" path="res://coin.gd" id="1_d5gmh"]
+
+[node name="coin" type="Area2D" unique_id=1808577952]
+script = ExtResource("1_d5gmh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1074565592]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=29429554]
